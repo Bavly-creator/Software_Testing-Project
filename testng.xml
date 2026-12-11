@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PHPTRAVELS Demo Automation">
+    <listeners>
+        <listener class-name="listeners.ScreenshotOnFailureListener"/>
+        <listener class-name="listeners.ExtentReportListener"/>
+    </listeners>
+    <test name="PHPTRAVELS Live Demo Flows">
+        <classes>
+            <class name="tests.DemoPageTests"/>
+            <class name="tests.NavigationTests"/>
+            <class name="tests.HotelSearchTests"/>
+            <class name="tests.FlightSearchTests"/>
+            <class name="tests.FlightBookingTests"/>
+            <class name="tests.UserLoginTests"/>
+            <class name="tests.SignupTests"/>
+            <class name="tests.AdminLoginTests"/>
+        </classes>
+    </test>
+</suite>
